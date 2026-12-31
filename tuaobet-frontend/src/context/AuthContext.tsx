@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
 import { apiFetch } from '../services/api';
 import { getSocket, refreshSocketAuth } from '../services/socket';
+import { disconnectTrucoSocket, refreshTrucoSocketAuth } from '../services/trucoSocket';
 
 const TOKEN_KEY = 'tuaobet_token';
 const USER_KEY = 'tuaobet_user';
@@ -62,6 +63,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const token = localStorage.getItem(TOKEN_KEY);
     if (!token) {
       setUser(null);
+      disconnectTrucoSocket();
       setAuthReady(true);
       return;
     }
@@ -71,10 +73,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       persistUser(me);
       getSocket();
       refreshSocketAuth();
+      refreshTrucoSocketAuth();
     } catch {
       localStorage.removeItem(TOKEN_KEY);
       setUser(null);
       persistUser(null);
+      disconnectTrucoSocket();
     } finally {
       setAuthReady(true);
     }
@@ -124,6 +128,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setUser(data.user);
       persistUser(data.user);
       refreshSocketAuth();
+      refreshTrucoSocketAuth();
       setIsLoginModalOpen(false);
     } finally {
       setIsLoading(false);
@@ -141,6 +146,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       setUser(data.user);
       persistUser(data.user);
       refreshSocketAuth();
+      refreshTrucoSocketAuth();
       setIsRegisterModalOpen(false);
     } finally {
       setIsLoading(false);
@@ -152,6 +158,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setUser(null);
     persistUser(null);
     refreshSocketAuth();
+    disconnectTrucoSocket();
   };
 
   const setUserBalance = useCallback((balance: number) => {

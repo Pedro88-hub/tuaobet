@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 200" role="img" aria-label="6 de spades">
+  <rect x="3" y="3" width="134" height="194" rx="14" fill="#F7F1E4" stroke="#00D9E9" stroke-width="3"/>
+  <rect x="10" y="10" width="120" height="180" rx="10" fill="none" stroke="#263743" stroke-width="1.5"/>
+  <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#1b2a22">6</text>
+  <path d="M24 38 C33.2 45.6 31.6 50.4 24 47.44 C16.4 50.4 14.8 45.6 24 38Z" fill="#1b2a22"/><rect x="22.72" y="46.96" width="2.56" height="5.6" rx="0.64" fill="#1b2a22"/>
+  <g transform="rotate(180 70 100)">
+    <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#1b2a22">6</text>
+    <path d="M24 38 C33.2 45.6 31.6 50.4 24 47.44 C16.4 50.4 14.8 45.6 24 38Z" fill="#1b2a22"/><rect x="22.72" y="46.96" width="2.56" height="5.6" rx="0.64" fill="#1b2a22"/>
+  </g>
+  <path d="M46 46 C59.8 57.4 57.4 64.6 46 60.16 C34.6 64.6 32.2 57.4 46 46Z" fill="#1b2a22"/><rect x="44.08" y="59.44" width="3.84" height="8.399999999999999" rx="0.96" fill="#1b2a22"/><path d="M94 46 C107.8 57.4 105.4 64.6 94 60.16 C82.6 64.6 80.2 57.4 94 46Z" fill="#1b2a22"/><rect x="92.08" y="59.44" width="3.84" height="8.399999999999999" rx="0.96" fill="#1b2a22"/><path d="M46 88 C59.8 99.4 57.4 106.6 46 102.16 C34.6 106.6 32.2 99.4 46 88Z" fill="#1b2a22"/><rect x="44.08" y="101.44" width="3.84" height="8.399999999999999" rx="0.96" fill="#1b2a22"/><path d="M94 88 C107.8 99.4 105.4 106.6 94 102.16 C82.6 106.6 80.2 99.4 94 88Z" fill="#1b2a22"/><rect x="92.08" y="101.44" width="3.84" height="8.399999999999999" rx="0.96" fill="#1b2a22"/><path d="M46 130 C59.8 141.4 57.4 148.6 46 144.16 C34.6 148.6 32.2 141.4 46 130Z" fill="#1b2a22"/><rect x="44.08" y="143.44" width="3.84" height="8.399999999999999" rx="0.96" fill="#1b2a22"/><path d="M94 130 C107.8 141.4 105.4 148.6 94 144.16 C82.6 148.6 80.2 141.4 94 130Z" fill="#1b2a22"/><rect x="92.08" y="143.44" width="3.84" height="8.399999999999999" rx="0.96" fill="#1b2a22"/>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "format": "wav",
+  "sampleRate": 22050,
+  "channels": 1,
+  "sounds": [
+    "shuffle",
+    "deal",
+    "play",
+    "truco",
+    "seis",
+    "nove",
+    "doze",
+    "accept",
+    "refuse",
+    "victory",
+    "defeat",
+    "notify"
+  ]
+}

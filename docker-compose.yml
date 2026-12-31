@@ -46,6 +46,7 @@ services:
       # Várias origens separadas por vírgula (site Docker :8080 + Vite dev :5173)
       FRONTEND_URL: http://localhost:8080,http://localhost:5173
       NODE_ENV: production
+      TRUCO_SERVICE_SECRET: ${TRUCO_SERVICE_SECRET:-troque-por-um-segredo-compartilhado-com-o-game-server}
       # Chave gratuita: https://dashboard.api-football.com/ (substitui football-data.org)
       APISPORTS_FOOTBALL_KEY: ${APISPORTS_FOOTBALL_KEY:-}
       # Fuso para datas/horários dos jogos na API e queryDate na BD (Brasil)
@@ -69,6 +70,8 @@ services:
       args:
         # Deve coincidir com a porta publicada do backend acima
         VITE_API_URL: http://localhost:3001
+        VITE_TRUCO_SOCKET_URL: http://localhost:3011
+        VITE_TRUCO_HTTP_URL: http://localhost:3011
     container_name: tuaobet-frontend
     restart: unless-stopped
     ports:

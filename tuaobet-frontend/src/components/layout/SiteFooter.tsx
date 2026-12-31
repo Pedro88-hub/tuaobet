@@ -18,6 +18,7 @@ const USEFUL_LINKS = [
   { label: 'Justiça', to: '/fairness' },
   { label: 'Plinko', to: '/plinko' },
   { label: 'Baccarat', to: '/baccarat' },
+  { label: 'Truco', to: '/truco' },
 ] as const;
 
 const ABOUT_LINKS = [

@@ -1,0 +1,5 @@
+ViraTruco — efeitos sonoros da mesa
+
+Todos os arquivos WAV desta pasta são originais (original work), sintetizados para o ViraTruco.
+Não há sample de outro jogo, biblioteca comercial ou gravação de terceiros.
+Licença: uso exclusivo do projeto ViraTruco, com os mesmos termos do repositório.

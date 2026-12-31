@@ -13,6 +13,11 @@ import { Fairness } from './pages/institutional/Fairness';
 import { InstitutionalStub } from './pages/institutional/InstitutionalStub';
 import { SportsPage } from './pages/SportsPage';
 import { AdminPage } from './pages/AdminPage';
+import { TrucoFriendsPage } from './pages/truco/TrucoFriendsPage';
+import { TrucoLobbyPage } from './pages/truco/TrucoLobbyPage';
+import { TrucoMatchPage } from './pages/truco/TrucoMatchPage';
+import { TrucoRankingPage } from './pages/truco/TrucoRankingPage';
+import { TrucoRoomPage } from './pages/truco/TrucoRoomPage';
 
 function App() {
   return (
@@ -29,6 +34,11 @@ function App() {
             <Route path="/dice" element={<DiceGame />} />
             <Route path="/tower" element={<TowerGame />} />
             <Route path="/baccarat" element={<BaccaratGame />} />
+            <Route path="/truco" element={<TrucoLobbyPage />} />
+            <Route path="/truco/sala/:code" element={<TrucoRoomPage />} />
+            <Route path="/truco/mesa/:id" element={<TrucoMatchPage />} />
+            <Route path="/truco/amigos" element={<TrucoFriendsPage />} />
+            <Route path="/truco/ranking" element={<TrucoRankingPage />} />
             <Route path="/fairness" element={<Fairness />} />
             <Route path="/termos" element={<InstitutionalStub title="Termos de Serviço" />} />
             <Route path="/privacidade" element={<InstitutionalStub title="Política de Privacidade" />} />

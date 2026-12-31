@@ -28,6 +28,7 @@
 4. Environment variables:
    - `DATABASE_URL` = string do Neon
    - `JWT_SECRET` = string longa aleatória (ou deixa o Blueprint gerar)
+   - `TRUCO_SERVICE_SECRET` = o mesmo segredo usado no game-server ViraTruco
    - `FRONTEND_URL` = `https://pedro88-hub.github.io,https://tuao.dev.br,https://bet.tuao.dev.br,http://localhost:5173,http://localhost:8080`
    - `ADMIN_EMAILS` = o teu email (opcional)
    - `APISPORTS_FOOTBALL_KEY` = a tua chave (opcional, para desporto)
@@ -41,10 +42,16 @@ No PC, na pasta do projeto:
 
 ```powershell
 $env:VITE_API_URL = "https://tuaobet-api.onrender.com"
+$env:VITE_TRUCO_SOCKET_URL = "https://URL-PUBLICA-DO-GAME-SERVER"
+$env:VITE_TRUCO_HTTP_URL = "https://URL-PUBLICA-DO-GAME-SERVER"
 .\deploy-pages.ps1
 ```
 
 (Substitui pela URL real que o Render mostrar.)
+
+## Truco (ViraTruco)
+
+O truco **não cabe** no plano free Render + GitHub Pages. Precisa de um **game-server contínuo** (WebSocket na porta 3011), **Redis** e o **Postgres do ViraTruco** sempre ligados — o freeze do Render e o Pages não servem WebSocket persistente. Em produção, hospedar o game-server e o Redis num serviço que não durma; a API TuaoBet continua a ser a fonte de JWT e carteira (`JWT_SECRET` e `TRUCO_SERVICE_SECRET` iguais nos dois lados). No frontend publicado, `VITE_TRUCO_SOCKET_URL` e `VITE_TRUCO_HTTP_URL` têm de ser a URL pública desse game-server. Antes do primeiro arranque, aplicar as migrations `truco_holds`, `bet_id` e `release_idem` na TuaoBet e `stake_tier_high` no banco do truco.
 
 ## Notas do plano free
 

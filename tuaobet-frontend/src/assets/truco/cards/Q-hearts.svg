@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 200" role="img" aria-label="Q de hearts">
+  <rect x="3" y="3" width="134" height="194" rx="14" fill="#F7F1E4" stroke="#00D9E9" stroke-width="3"/>
+  <rect x="10" y="10" width="120" height="180" rx="10" fill="none" stroke="#263743" stroke-width="1.5"/>
+  <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#c23b3b">Q</text>
+  <path d="M24 52.8 C14.4 46.8 16.4 39.2 24 44 C31.6 39.2 33.6 46.8 24 52.8Z" fill="#c23b3b"/>
+  <g transform="rotate(180 70 100)">
+    <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#c23b3b">Q</text>
+    <path d="M24 52.8 C14.4 46.8 16.4 39.2 24 44 C31.6 39.2 33.6 46.8 24 52.8Z" fill="#c23b3b"/>
+  </g>
+  <circle cx="70" cy="86" r="18" fill="#f0c9a0"/><path d="M48 78c6-22 38-22 44 0" fill="#c23b3b"/><path d="M50 118c8-16 32-16 40 0v18H50Z" fill="#c23b3b"/><circle cx="63" cy="86" r="2" fill="#1b2a22"/><circle cx="77" cy="86" r="2" fill="#1b2a22"/>
+</svg>

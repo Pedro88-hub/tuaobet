@@ -22,6 +22,10 @@ if (-not $env:VITE_API_URL) {
   $env:VITE_API_URL = "https://tuaobet.onrender.com"
 }
 
+if (-not $env:VITE_TRUCO_SOCKET_URL -or -not $env:VITE_TRUCO_HTTP_URL) {
+  Write-Host "Defina VITE_TRUCO_SOCKET_URL e VITE_TRUCO_HTTP_URL com a URL publica do game-server. Sem isso o site publicado chama localhost:3011." -ForegroundColor Yellow
+}
+
 Push-Location $Frontend
 npm ci
 npm run build

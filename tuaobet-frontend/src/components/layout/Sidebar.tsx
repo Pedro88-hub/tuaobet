@@ -11,6 +11,7 @@ import {
   ChevronUp,
   Search,
   Spade,
+  Club,
 } from 'lucide-react';
 import { cn } from '../../lib/utils';
 import { TuaoLogoMark } from '../brand/TuaoLogoMark';
@@ -30,6 +31,7 @@ type SidebarGame = {
 
 const games: SidebarGame[] = [
   { name: 'Baccarat', icon: Spade, path: '/baccarat' },
+  { name: 'Truco', icon: Club, path: '/truco' },
   { name: 'Crash', icon: Rocket, path: '/crash' },
   { name: 'Double', icon: Disc, path: '/double' },
   { name: 'Mines', icon: Bomb, path: '/mines' },
@@ -109,7 +111,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ isExpanded, isMobileOpen, clos
                 <p className="py-4 text-center text-xs text-tuao-text-secondary">Nenhum jogo encontrado.</p>
               ) : (
                 filteredGames.map((game) => {
-                  const isActive = location.pathname === game.path;
+                  const isActive =
+                    game.path === '/truco'
+                      ? location.pathname === '/truco' || location.pathname.startsWith('/truco/')
+                      : location.pathname === game.path;
                   return (
                     <Link
                       key={game.path}
@@ -152,7 +157,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ isExpanded, isMobileOpen, clos
 
           <nav className="space-y-1 px-2">
             {games.map((game) => {
-              const isActive = location.pathname === game.path;
+              const isActive =
+                game.path === '/truco'
+                  ? location.pathname === '/truco' || location.pathname.startsWith('/truco/')
+                  : location.pathname === game.path;
               return (
                 <Link
                   key={game.path}

@@ -8,6 +8,7 @@ import gameRoutes from './routes/gameRoutes';
 import sportsRoutes from './routes/sportsRoutes';
 import adminRoutes from './routes/adminRoutes';
 import publicSiteRoutes from './routes/publicSiteRoutes';
+import trucoInternalRoutes from './routes/trucoInternalRoutes';
 import { initCrashGame } from './games/crash/crashEngine';
 import { initDoubleGame } from './games/double/doubleEngine';
 import { initBaccaratGame } from './games/baccarat/baccaratEngine';
@@ -55,6 +56,7 @@ app.use('/api/public', publicSiteRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/games', gameRoutes);
 app.use('/api/sports', sportsRoutes);
+app.use('/api/internal/truco', trucoInternalRoutes);
 
 const io = new Server(server, {
   cors: {

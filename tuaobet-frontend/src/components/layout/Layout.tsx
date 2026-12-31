@@ -56,7 +56,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
           // Removida a margem direita (lg:mr-80) pois não há mais sidebar direita
         )}>
           <GlobalAnnouncementBar />
-          <div className="mx-auto min-h-full min-w-0 max-w-[1400px] p-4 pb-24 md:p-6 lg:pb-6">
+          <div className="mx-auto min-h-full min-w-0 max-w-[1400px] p-4 pb-[7.5rem] md:p-6 lg:pb-6">
             {children}
           </div>
 

@@ -12,8 +12,11 @@ services:
   backend:
     environment:
       FRONTEND_URL: ${PUBLIC_FRONTEND_URL:-https://tuao.dev.br,https://bet.tuao.dev.br,http://localhost:8080,http://localhost:5173}
+      TRUCO_SERVICE_SECRET: ${TRUCO_SERVICE_SECRET:-troque-por-um-segredo-compartilhado-com-o-game-server}
 
   frontend:
     build:
       args:
         VITE_API_URL: ${PUBLIC_API_URL:-https://api.tuao.dev.br}
+        VITE_TRUCO_SOCKET_URL: ${PUBLIC_TRUCO_URL:-http://localhost:3011}
+        VITE_TRUCO_HTTP_URL: ${PUBLIC_TRUCO_URL:-http://localhost:3011}

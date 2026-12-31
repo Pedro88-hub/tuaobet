@@ -21,6 +21,8 @@ services:
         generateValue: true
       - key: DATABASE_URL
         sync: false
+      - key: TRUCO_SERVICE_SECRET
+        sync: false
       - key: ADMIN_EMAILS
         sync: false
       - key: APISPORTS_FOOTBALL_KEY

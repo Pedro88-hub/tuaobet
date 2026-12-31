@@ -34,9 +34,15 @@ jobs:
           # Domínio custom bet.tuao.dev.br — base na raiz (não /tuaobet/)
           VITE_BASE_PATH: /
           VITE_API_URL: ${{ secrets.VITE_API_URL }}
+          VITE_TRUCO_SOCKET_URL: ${{ secrets.VITE_TRUCO_SOCKET_URL }}
+          VITE_TRUCO_HTTP_URL: ${{ secrets.VITE_TRUCO_HTTP_URL }}
         run: |
           if [ -z "$VITE_API_URL" ]; then
             export VITE_API_URL="https://tuaobet.onrender.com"
+          fi
+          if [ -z "$VITE_TRUCO_SOCKET_URL" ] || [ -z "$VITE_TRUCO_HTTP_URL" ]; then
+            echo "VITE_TRUCO_SOCKET_URL e VITE_TRUCO_HTTP_URL precisam apontar ao game-server publico."
+            exit 1
           fi
           npm ci
           npm run build

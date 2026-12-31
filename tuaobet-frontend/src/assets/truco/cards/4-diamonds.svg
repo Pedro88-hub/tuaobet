@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 200" role="img" aria-label="4 de diamonds">
+  <rect x="3" y="3" width="134" height="194" rx="14" fill="#F7F1E4" stroke="#00D9E9" stroke-width="3"/>
+  <rect x="10" y="10" width="120" height="180" rx="10" fill="none" stroke="#263743" stroke-width="1.5"/>
+  <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#c23b3b">4</text>
+  <polygon points="24,38 29.759999999999998,46 24,54 18.240000000000002,46" fill="#c23b3b"/>
+  <g transform="rotate(180 70 100)">
+    <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#c23b3b">4</text>
+    <polygon points="24,38 29.759999999999998,46 24,54 18.240000000000002,46" fill="#c23b3b"/>
+  </g>
+  <polygon points="46,50 54.64,62 46,74 37.36,62" fill="#c23b3b"/><polygon points="94,50 102.64,62 94,74 85.36,62" fill="#c23b3b"/><polygon points="46,126 54.64,138 46,150 37.36,138" fill="#c23b3b"/><polygon points="94,126 102.64,138 94,150 85.36,138" fill="#c23b3b"/>
+</svg>

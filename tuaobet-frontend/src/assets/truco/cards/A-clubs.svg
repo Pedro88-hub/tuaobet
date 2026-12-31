@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 200" role="img" aria-label="A de clubs">
+  <rect x="3" y="3" width="134" height="194" rx="14" fill="#F7F1E4" stroke="#00D9E9" stroke-width="3"/>
+  <rect x="10" y="10" width="120" height="180" rx="10" fill="none" stroke="#263743" stroke-width="1.5"/>
+  <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#1b2a22">A</text>
+  <circle cx="24" cy="42.64" r="3.36" fill="#1b2a22"/><circle cx="20.64" cy="46.96" r="3.36" fill="#1b2a22"/><circle cx="27.36" cy="46.96" r="3.36" fill="#1b2a22"/><rect x="22.88" y="47.44" width="2.24" height="4.96" rx="0.64" fill="#1b2a22"/>
+  <g transform="rotate(180 70 100)">
+    <text x="16" y="32" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#1b2a22">A</text>
+    <circle cx="24" cy="42.64" r="3.36" fill="#1b2a22"/><circle cx="20.64" cy="46.96" r="3.36" fill="#1b2a22"/><circle cx="27.36" cy="46.96" r="3.36" fill="#1b2a22"/><rect x="22.88" y="47.44" width="2.24" height="4.96" rx="0.64" fill="#1b2a22"/>
+  </g>
+  <circle cx="70" cy="90.76" r="9.24" fill="#1b2a22"/><circle cx="60.76" cy="102.64" r="9.24" fill="#1b2a22"/><circle cx="79.24" cy="102.64" r="9.24" fill="#1b2a22"/><rect x="66.92" y="103.96" width="6.16" height="13.64" rx="1.76" fill="#1b2a22"/>
+</svg>

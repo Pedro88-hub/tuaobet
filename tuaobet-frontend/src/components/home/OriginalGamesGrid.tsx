@@ -10,6 +10,7 @@ import diceArt from '../../assets/originals/dice.png';
 import plinkoArt from '../../assets/originals/plinko.png';
 import towerArt from '../../assets/originals/tower.png';
 import baccaratArt from '../../assets/originals/baccarat.svg';
+import trucoArt from '../../assets/originals/truco.svg';
 
 type GameItem = {
   name: string;
@@ -20,6 +21,7 @@ type GameItem = {
 
 const games: GameItem[] = [
   { name: 'Baccarat', path: '/baccarat', image: baccaratArt },
+  { name: 'Truco', path: '/truco', image: trucoArt },
   { name: 'Crash', path: '/crash', image: crashArt },
   { name: 'Double', path: '/double', image: doubleArt },
   { name: 'Mines', path: '/mines', image: minesArt },

@@ -1,0 +1,228 @@
+.truco-page {
+  --truco-felt: #12352c;
+  --truco-felt-edge: #1b4a3d;
+  color: #fff;
+}
+
+.truco-page button,
+.truco-page input {
+  touch-action: manipulation;
+}
+
+.truco-card {
+  display: inline-block;
+  width: clamp(54px, 16vw, 92px);
+  aspect-ratio: 7 / 10;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  vertical-align: top;
+  transition: transform 180ms ease, filter 180ms ease;
+}
+
+.truco-card-compact {
+  width: clamp(42px, 12vw, 72px);
+}
+
+.truco-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 10px rgb(0 0 0 / 0.35));
+}
+
+.truco-card[data-selected='true'] {
+  transform: translateY(-12px);
+}
+
+.truco-card[data-manilha='true'] img {
+  filter: drop-shadow(0 0 8px rgb(0 240 255 / 0.85));
+}
+
+.truco-deal {
+  animation: truco-deal 420ms ease both;
+}
+
+.truco-play {
+  animation: truco-play 380ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.truco-reveal {
+  animation: truco-reveal 460ms ease both;
+}
+
+.truco-manilha img,
+.truco-manilha-label {
+  animation: truco-manilha 900ms ease;
+}
+
+.truco-score {
+  animation: truco-score 520ms ease;
+}
+
+.truco-round {
+  animation: truco-round 640ms ease;
+}
+
+.truco-end {
+  animation: truco-end 700ms ease;
+}
+
+.truco-banner {
+  animation: truco-banner 700ms ease both;
+}
+
+.truco-shuffle {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.truco-shuffle-card {
+  display: block;
+  width: 42px;
+  height: 60px;
+  background: var(--truco-back) center / contain no-repeat;
+  filter: drop-shadow(0 8px 10px rgb(0 0 0 / 0.35));
+  animation: truco-shuffle 680ms ease-in-out infinite;
+}
+
+.truco-shuffle-card:nth-child(2) {
+  animation-delay: 90ms;
+}
+
+.truco-shuffle-card:nth-child(3) {
+  animation-delay: 180ms;
+}
+
+.truco-table-board {
+  background:
+    radial-gradient(circle at 50% 45%, #1a5a48 0%, var(--truco-felt) 62%, #0b241e 100%);
+  border: 1px solid var(--truco-felt-edge);
+  border-radius: 16px;
+}
+
+@keyframes truco-deal {
+  from {
+    opacity: 0;
+    transform: translateY(-36px) scale(0.78) rotate(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes truco-play {
+  from {
+    opacity: 0;
+    transform: translateY(56px) scale(0.72);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes truco-reveal {
+  from {
+    transform: rotateY(90deg) scale(0.92);
+    opacity: 0.2;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@keyframes truco-manilha {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 8px rgb(0 240 255 / 0.85));
+  }
+  50% {
+    filter: drop-shadow(0 0 16px rgb(0 240 255 / 1));
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes truco-score {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes truco-round {
+  0% {
+    filter: brightness(1);
+  }
+  40% {
+    filter: brightness(1.18);
+  }
+  100% {
+    filter: brightness(1);
+  }
+}
+
+@keyframes truco-end {
+  from {
+    filter: saturate(0.7);
+  }
+  to {
+    filter: none;
+  }
+}
+
+@keyframes truco-banner {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes truco-shuffle {
+  0%,
+  100% {
+    transform: translateX(0) rotate(-8deg);
+  }
+  50% {
+    transform: translateX(10px) rotate(8deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .truco-card,
+  .truco-deal,
+  .truco-play,
+  .truco-reveal,
+  .truco-manilha img,
+  .truco-manilha-label,
+  .truco-score,
+  .truco-round,
+  .truco-end,
+  .truco-banner,
+  .truco-shuffle-card {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .truco-card {
+    width: clamp(54px, 18vw, 72px);
+  }
+
+  .truco-card-compact {
+    width: 44px;
+  }
+}

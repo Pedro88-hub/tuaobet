@@ -28,6 +28,10 @@ Thumbs.db
 *.swp
 .claude/
 
+# Scratch local
+.tmp/
+**/.tmp/
+
 # Logs & cache
 *.log
 npm-debug.log*
